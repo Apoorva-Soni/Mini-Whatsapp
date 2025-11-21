@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3eadf;   /* aesthetic soft beige */
+    padding: 20px;
+    color: #5a4636;        /* warm mocha brown */
+}
+
+/* Heading */
+h3 {
+    text-align: center;
+    color: #6a4f3b;        /* deep latte brown */
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Center container */
+form, body > * {
+    display: block;
+    margin: 12px auto;
+    width: 90%;
+    max-width: 420px;
+}
+
+/* Input fields */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    background: #fff9f3;       /* creamy peach-beige */
+    border: 2px solid #e0cbb6; /* soft tan border */
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 15px;
+    transition: 0.25s ease;
+    color: #5a4636;            /* dark beige text */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+}
+
+input:focus, textarea:focus {
+    border-color: #d2a679;     /* caramel beige */
+    box-shadow: 0 0 6px rgba(210, 166, 121, 0.5);
+}
+
+/* Message box */
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* Aesthetic Button */
+button {
+    background-color: #d2a679;   /* caramel beige */
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease;
+    box-shadow: 0 3px 7px rgba(0,0,0,0.12);
+}
+
+button:hover {
+    background-color: #c29063;  /* warm cinnamon */
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.96);
+}
